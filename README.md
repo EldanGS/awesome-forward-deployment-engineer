@@ -86,6 +86,7 @@ Popularized at Palantir and now hired by OpenAI, Anthropic, Scale AI, Sierra, Ra
 - [The FDE Handbook](https://github.com/RichardXu001/the-fde-handbook) - Open-source playbook on delivering enterprise AI as an FDE (Chinese and English).
 - [FDE Guidance Book](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) - Popular beginner guide to the FDE role (in Chinese).
 - [Forward Deployed Engineering Guide](https://github.com/yeasy/forward_deployed_engineering_guide) - Best-practice guide to forward deployed engineering (in Chinese).
+- [FDE Dispatch Data Hub](https://fdedispatch.com/fde-data/) - Monthly CC BY 4.0 datasets on forward deployed engineer skills, pay, locations, and job titles across public job boards.
 
 ### Companies Hiring FDEs
 
